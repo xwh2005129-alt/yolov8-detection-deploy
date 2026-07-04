@@ -1,0 +1,29 @@
+# 数据
+dataset/VOCtrainval*/
+dataset/VOCtrainval*.tar
+dataset/*.tar
+dataset/images/
+dataset/labels/
+dataset/txt/
+dataset/train/
+dataset/label/
+
+# 误提交文件
+*.exe
+Untitled-*
+
+# 训练产物
+runs/
+predict/
+models/*.pt
+models/*.onnx
+models/*.engine
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,11 @@
+ultralytics
+torch
+opencv-python
+numpy
+fastapi
+uvicorn
+python-multipart
+onnx
+onnxruntime-gpu   # 或 onnxruntime（CPU）
+# tensorrt        # 通常本地装
+zai-sdk==0.2.3         
